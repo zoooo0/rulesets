@@ -1,8 +1,8 @@
 # NAME: Apple
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-19 16:29:31
-# DOMAIN: 281
+# UPDATED: 2026-12-30 16:01:46
+# DOMAIN: 282
 # DOMAIN-SUFFIX: 1644
 # DOMAIN-KEYWORD: 5
 # USER-AGENT: 5
@@ -99,6 +99,7 @@ DOMAIN,cvws.icloud-content.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com
